@@ -64,7 +64,7 @@ void loop() {
 
     // ROS publish
     adc_msg.adc0 = duration[0]; // left UD
-    adc_msg.adc1 = duration[7]; // left LR
+    adc_msg.adc1 = duration[1]; // left LR
     adc_msg.adc2 = duration[2]; // right UD
     adc_msg.adc3 = duration[3]; // right LR
     adc_msg.adc4 = duration[4]; // switch SA
