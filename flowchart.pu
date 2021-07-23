@@ -1,0 +1,25 @@
+@startuml
+
+start
+:next(0)|
+
+partition setup() {
+    :シリアル通信速度を 9600 に設定;
+    :2-9番ピンを入力モードに設定;
+    :time_pastに現在時刻を設定;
+}
+
+while (1)
+
+while (i=0; i<NUM)
+    :信号を読んでMAP_LOWからMAP_HIGHの間にマップ;
+    :i++;
+endwhile
+
+endwhile
+
+:test()|
+
+stop
+
+@enduml
