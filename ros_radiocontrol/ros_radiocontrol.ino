@@ -7,10 +7,10 @@
 #include <std_msgs/String.h>
 #include <rosserial_arduino/Adc.h>
 
-ros::NodeHandle  nh;
+ros::NodeHandle  nh;                  // instantiate the node handle
 
-rosserial_arduino::Adc adc_msg;
-ros::Publisher radiocontrol("radiocontrol", &adc_msg);
+rosserial_arduino::Adc adc_msg;       
+ros::Publisher radiocontrol("radiocontrol", &adc_msg);  // instantiate publisher
 
 //-----
 
@@ -32,8 +32,8 @@ unsigned long time_present = 0;
 const int INTERVAL = 100;
 
 void setup() {
-  nh.initNode();
-  nh.advertise(radiocontrol);
+  nh.initNode();                      // initialize node handle
+  nh.advertise(radiocontrol);         // advertize node handle
 
 //  // シリアルモニタ出力（調整用）
 //  Serial.begin(115200);
