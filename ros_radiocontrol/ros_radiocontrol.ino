@@ -107,7 +107,7 @@ void loop() {
  * @return void
  * @sa なし
  * @detail 詳細な説明 
- * /
+ */
 void get_propo_sig(int (&duration)[NUM_INPIN]){
 
   int i;
