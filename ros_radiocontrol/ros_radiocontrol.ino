@@ -38,9 +38,11 @@ void setup() {
 //  // シリアルモニタ出力（調整用）
 //  Serial.begin(115200);
 
-  for(i=0; i<=NUM_INPIN-1; i++){      // 入力ピン設定（受信機）
-    pinMode(CH1+i, INPUT);
-  }
+  // for(i=0; i<=NUM_INPIN-1; i++){      // 入力ピン設定（受信機）
+  //   pinMode(CH1+i, INPUT);
+  // }
+  propo_init();
+  
   time_past = millis();
 }
 
@@ -49,7 +51,7 @@ void loop() {
   // for(i=0; i<=NUM_INPIN-1; i++){ 
   //   duration[i] = map(pulseIn(CH1+i, HIGH), SIG_LOW, SIG_HIGH, MAP_LOW, MAP_HIGH);
   // }
-  get_propo_sig(duration);
+  propo_sig_get(duration);
   
   time_present = millis();
   if(time_present >= time_past + INTERVAL){
@@ -108,7 +110,7 @@ void loop() {
  * @sa なし
  * @detail 詳細な説明 
  */
-void get_propo_sig(int (&duration)[NUM_INPIN]){
+void propo_sig_get(int (&duration)[NUM_INPIN]){
 
   int i;
 
@@ -117,3 +119,17 @@ void get_propo_sig(int (&duration)[NUM_INPIN]){
   }
 }
 
+/**
+ * @fn
+ * ラジコン用受信機の信号を受けるための初期設定
+ * @brief 要約説明
+ * @param なし
+ * @return なし
+ * @sa なし
+ * @detail 入力ピン初期化：CH1 を受信機１番ピンとして，NUM_INPIN まで入力に設定
+ */
+void propo_init(void){
+  for(i=0; i<=NUM_INPIN-1; i++){      // 入力ピン設定（受信機）
+    pinMode(CH1+i, INPUT);
+  }
+} 
