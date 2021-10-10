@@ -1,7 +1,7 @@
 // rosserial用プロポ（Futaba T14GS）プログラム（Pro micro 用）
 // (2021 K. Kameyama)
 //==================================================
-#define USE_USBCON
+// #define USE_USBCON
 
 #include <ros.h>
 #include <std_msgs/String.h>
