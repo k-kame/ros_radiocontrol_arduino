@@ -1,4 +1,4 @@
-// rosserial用プロポ（Futaba T14GS）プログラム（Pro micro 用）
+// rosserial 用プロポ（Futaba T14GS）プログラム（Pro micro 用）
 // (2021 K. Kameyama)
 //==================================================
 // #define USE_USBCON
@@ -46,9 +46,10 @@ void setup() {
 
 void loop() {
   // 信号を読んで，MAP_LOWからMAP_HIGHの間にマップ
-  for(i=0; i<=NUM_INPIN-1; i++){ 
-    duration[i] = map(pulseIn(CH1+i, HIGH), SIG_LOW, SIG_HIGH, MAP_LOW, MAP_HIGH);
-  }
+  // for(i=0; i<=NUM_INPIN-1; i++){ 
+  //   duration[i] = map(pulseIn(CH1+i, HIGH), SIG_LOW, SIG_HIGH, MAP_LOW, MAP_HIGH);
+  // }
+  get_propo_sig(duration);
   
   time_present = millis();
   if(time_present >= time_past + INTERVAL){
@@ -97,3 +98,14 @@ void loop() {
 // void pinPrint(int pin){
 //   Serial.print(pin); Serial.print("\t");
 // }
+
+// 信号を読んで，MAP_LOWからMAP_HIGHの間にマップ
+void get_propo_sig(int (&duration)[NUM_INPIN]){
+
+  int i;
+
+  for(i=0; i<=NUM_INPIN-1; i++){ 
+    duration[i] = map(pulseIn(CH1+i, HIGH), SIG_LOW, SIG_HIGH, MAP_LOW, MAP_HIGH);
+  }
+}
+
