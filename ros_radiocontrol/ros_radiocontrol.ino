@@ -99,7 +99,15 @@ void loop() {
 //   Serial.print(pin); Serial.print("\t");
 // }
 
-// 信号を読んで，MAP_LOWからMAP_HIGHの間にマップ
+/**
+ * @fn
+ * ラジコン用受信機の信号を読んで MAP_LOW から MAP_HIGH の間にマップ
+ * @brief 要約説明
+ * @param (duration) 受信信号のマップ値 [MAP_LOW, MAP_HIGH]
+ * @return void
+ * @sa なし
+ * @detail 詳細な説明 
+ * /
 void get_propo_sig(int (&duration)[NUM_INPIN]){
 
   int i;
