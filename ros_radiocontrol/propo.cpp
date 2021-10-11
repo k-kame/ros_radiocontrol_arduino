@@ -70,7 +70,7 @@ void propo_outputraw(int i){
  * @detail この関数を使って MAP_LAW と MAP_HIGH を調整する
  */
 void propo_measure(void){
-    propo_outputraw(2); // 右レバー上下
+    propo_outputraw(2); // 右レバー上下（Futaba T14GS では）
     propo_outputraw(3); // 左レバー左右
     propo_outputraw(1); // 左レバー上下
 }
