@@ -1,0 +1,23 @@
+#######################################
+# Syntax Coloring Map Sample library
+# KEYWORD1 – 型 (Datatypes, Class)
+# KEYWORD2 – メンバー関数と関数 (Methods and Functions)
+# KEYWORD3
+# LITERAL1 – 定数 (Constants)
+# LITERAL2
+# RESERVED_WORD
+# RESERVED_WORD2
+# DATA_TYPE
+# PREPROCESSOR
+#######################################
+
+#######################################
+# Datatypes (KEYWORD1)
+#######################################
+Sample		KEYWORD1
+
+#######################################
+# Methods and Functions (KEYWORD2)
+#######################################
+on			KEYWORD2
+off			KEYWORD2
