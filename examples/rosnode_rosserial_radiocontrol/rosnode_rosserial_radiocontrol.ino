@@ -1,6 +1,10 @@
-// rosserial 用プロポ（Futaba T14GS）プログラム（Pro micro 用）
-// (2021 K. Kameyama)
-//==================================================
+/**
+ * @file ros_radiocontrol_arduino.ino
+ * @brief ラジコン用無線送受信機ライブラリ（Futaba T14GS, Pro micro 用）
+ * @author K. Kameyama
+ * @date 2021.11
+ */
+
 // #define USE_USBCON
 
 #include <ros.h>

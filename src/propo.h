@@ -1,4 +1,9 @@
-#include <Arduino.h>
+/**
+ * @file propo.h
+ * @brief ラジコン用無線送受信機ライブラリ
+ * @author K. Kameyama
+ * @date 2021.11
+ */
 
 // 1st ピン／チャンネル数（連番を前提とする）
 const int CH1=2;                      // 1st input pin of Arduino
