@@ -21,14 +21,15 @@ public:
     PROPO(int ch1, int num_input);
     ~PROPO();
 
-    void propo_init(int ch1, int num_input);
     void propo_sig_get(void);
 
 public:
+    int _duration[SIZE_BUF];    // mapped value
+
+private:
     // 1st ピン／チャンネル数（連番を前提とする）
     int _ch1;                   // 1st input pin of Arduino
     int _num_input;             // Number of input channel
-    int _duration[SIZE_BUF];    // mapped value
 };
 
 #endif
