@@ -26,7 +26,9 @@ void loop() {
   if(millis() > time_past + INTERVAL){
     // ------------------------------
     // 信号をシリアル出力（注：Futaba T14GS のレバーとチャンネル関係依存）
-    Serial.println(t14gs._duration[2]);  // 右レバー上下
+    Serial.println(t14gs._duration[2]); // 右レバー上下
+    Serial.println(t14gs._duration[3]); // 左レバー左右
+    Serial.println(t14gs._duration[1]); // 左レバー上下
 
     // ------------------------------
     time_past = millis();
