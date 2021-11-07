@@ -1,0 +1,5 @@
+{
+    "board": "arduino:avr:uno",
+    "sketch": "examples\\propo_measurepwm\\propo_measurepwm.ino",
+    "programmer": "arduino:avrispmkii"
+}
