@@ -13,7 +13,7 @@
 
 #include "propo.h"
 
-ros::NodeHandle  nh;                                    // instantiate the node handle
+ros::NodeHandle  nh; // instantiate the node handle
 
 rosserial_arduino::Adc adc_msg;       
 ros::Publisher radiocontrol("radiocontrol", &adc_msg);  // instantiate publisher
@@ -25,11 +25,15 @@ unsigned long time_past    = 0;
 unsigned long time_present = 0;
 const int     INTERVAL     = 100;
 
-void setup() {
-  nh.initNode();                                        // initialize node handle
-  nh.advertise(radiocontrol);                           // advertize node handle
+// 接続状態
+int ch1 = 1;        // 1st input pin of Arduino
+int num_input = 8;  // 入力ch数
 
-  propo_init();
+void setup() {
+  nh.initNode();              // initialize node handle
+  nh.advertise(radiocontrol); // advertize node handle
+
+  propo_init(ch1, num_input);
 
   time_past = millis();
 }
@@ -53,9 +57,10 @@ void loop() {
 
     radiocontrol.publish( &adc_msg );
 
-    nh.spinOnce();
+    // nh.spinOnce();
     // -------------------------
   }
+  nh.spinOnce();
 
 // 以下調整用（本番ではコメントアウト）
 //  if(millis() > time_past + INTERVAL){

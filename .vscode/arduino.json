@@ -1,5 +1,5 @@
 {
     "board": "arduino:avr:uno",
-    "sketch": "examples\\rosnode_rosserial_radiocontrol\\rosnode_rosserial_radiocontrol.ino",
+    "sketch": "examples\\propo_measurepwm\\propo_measurepwm.ino",
     "programmer": "arduino:avrispmkii"
 }
