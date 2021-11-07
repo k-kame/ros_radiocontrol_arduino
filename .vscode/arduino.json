@@ -1,5 +1,5 @@
 {
-    "configuration": "cpu=16MHzatmega328",
-    "board": "arduino:avr:pro",
-    "sketch": "ros_radiocontrol\\ros_radiocontrol.ino"
+    "board": "arduino:avr:uno",
+    "sketch": "examples\\propo_measurepwm\\propo_measurepwm.ino",
+    "programmer": "arduino:avrispmkii"
 }
