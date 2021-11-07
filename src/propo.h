@@ -17,25 +17,18 @@
 
 class PROPO
 {
-public://関数
+public:
     PROPO(int ch1, int num_input);
     ~PROPO();
 
     void propo_init(int ch1, int num_input);
     void propo_sig_get(void);
 
-    // 設定値確認用用関数
-    // void propo_outputraw(int i);
-    // void propo_measure(void);
-
-// private:
-
-public://変数
+public:
     // 1st ピン／チャンネル数（連番を前提とする）
     int _ch1;                   // 1st input pin of Arduino
     int _num_input;             // Number of input channel
     int _duration[SIZE_BUF];    // mapped value
-// private:
 };
 
 #endif
